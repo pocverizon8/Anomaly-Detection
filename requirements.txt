@@ -1,0 +1,13 @@
+langchain-google-genai
+langchain-mcp-adapters
+mcp
+langgraph
+pandas
+numpy
+scikit-learn
+langchain
+langchain-openai
+pymongo
+streamlit
+nest_asyncio
+matplotlib
